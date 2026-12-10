@@ -1,4 +1,4 @@
-# Practical AI - Fall 2024 Final Project
+# Practical AI - Fall 2026 Final Project
 
 The final project for the semester will simulate use of the techniques we have covered in class so far in a professional setting.
 
